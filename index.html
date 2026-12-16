@@ -111,20 +111,20 @@ h1{
   -webkit-backdrop-filter:blur(8px);
   backdrop-filter:blur(8px);
 }
+
+/* Icon: image only, no letters, no gradient tiles */
 .ico{
   position:relative;overflow:hidden;flex:none;
   width:84px;height:84px;border-radius:26px;
-  display:grid;place-items:center;
-  font-family:'Sora',sans-serif;font-weight:800;font-size:44px;color:#fff;
+  background:var(--pill-bg);
+  border:1px solid var(--line);
   box-shadow:0 16px 32px -12px rgba(0,0,0,.55);
-  border:1px solid rgba(255,255,255,.14);
 }
-.ico img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
-.ico.has{background:none!important;box-shadow:0 16px 32px -12px rgba(0,0,0,.55)}
-.ico.has span{display:none}
-.o .ico{background:linear-gradient(145deg,#7a5cff,#b49cff)}
-.p .ico{background:linear-gradient(145deg,#12b886,#2ee6a6)}
-.m .ico{background:linear-gradient(145deg,#ff6b5b,#ffa38f)}
+.ico img{
+  position:absolute;inset:0;
+  width:100%;height:100%;
+  object-fit:cover;display:block;
+}
 
 .info{flex:1;min-width:0}
 .info h2{font-size:24px;font-weight:800;margin-bottom:12px}
@@ -189,7 +189,9 @@ footer{padding:0 0 40px;color:var(--mute);font-size:14px}
 
   <div class="list">
     <div class="app o">
-      <div class="ico"><span aria-hidden="true">O</span><img src="icon/oclone.png" alt="O Clone icon" onload="this.parentNode.classList.add('has')" onerror="this.remove()"></div>
+      <div class="ico">
+        <img src="icon/oclone.png" alt="O Clone icon" width="84" height="84">
+      </div>
       <div class="info">
         <h2>O Clone</h2>
         <div class="btns">
@@ -200,7 +202,9 @@ footer{padding:0 0 40px;color:var(--mute);font-size:14px}
     </div>
 
     <div class="app p">
-      <div class="ico"><span aria-hidden="true">P</span><img src="icon/pclone.png" alt="P Clone icon" onload="this.parentNode.classList.add('has')" onerror="this.remove()"></div>
+      <div class="ico">
+        <img src="icon/pclone.png" alt="P Clone icon" width="84" height="84">
+      </div>
       <div class="info">
         <h2>P Clone</h2>
         <div class="btns">
@@ -211,7 +215,9 @@ footer{padding:0 0 40px;color:var(--mute);font-size:14px}
     </div>
 
     <div class="app m">
-      <div class="ico"><span aria-hidden="true">M</span><img src="icon/mclone.png" alt="M Clone icon" onload="this.parentNode.classList.add('has')" onerror="this.remove()"></div>
+      <div class="ico">
+        <img src="icon/mclone.png" alt="M Clone icon" width="84" height="84">
+      </div>
       <div class="info">
         <h2>M Clone</h2>
         <div class="btns">
